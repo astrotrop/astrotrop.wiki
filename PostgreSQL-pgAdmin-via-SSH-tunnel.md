@@ -1,6 +1,6 @@
 This wiki page describes how to use a [SSH tunnel](https://en.wikipedia.org/wiki/Tunneling_protocol) to connect to the PostgreSQL database container.
 
-First step is to verify that you can connect to the server using your SSH keys.
+First step is to verify that you can connect to the server using your SSH keys. Login, list the home directory and exit.
 
     [user@laptop]
     ssh <USERNAME>@postgis-04.metagrid.xyz
@@ -15,7 +15,15 @@ Next, re-connect to the server adding a SSH tunnel connecting local host port 54
     [user@laptop]
     ssh -L 5432:postgis:5432  <USERNAME>@postgis-04.metagrid.xyz
 
-In another window, launch 
+Leaving the SSH connection open and try launching the PostgreSQL client in another window.
+
+    [user@laptop]
+    psql \
+        --host localhost \
+        --username "postgisuser" \
+        --dbname "postgisdata"
+
+The client should prompt you for the database password. Enter the password and check that you can connect.
 
 
 
