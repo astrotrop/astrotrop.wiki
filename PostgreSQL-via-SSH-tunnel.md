@@ -1,6 +1,6 @@
 This wiki page describes how to use a [SSH tunnel](https://en.wikipedia.org/wiki/Tunneling_protocol) to connect to the PostgreSQL database container.
 
-First step is to verify that you can connect to the server using your SSH keys. Login, list the home directory and exit.
+First step is to verify that you can connect to the server using your SSH keys.
 
     [user@laptop]
     ssh <USERNAME>@postgis-04.metagrid.xyz
