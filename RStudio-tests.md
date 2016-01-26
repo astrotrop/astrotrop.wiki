@@ -31,6 +31,29 @@ You can use the database connection to verify that the correct PostGIS version h
         # POSTGIS="2.1.4 r12966" GEOS="3.4.2-CAPI-1.8.2 r3921" ....
         #
 
+The following R code concatenates the hostname, database name, user name and password from the environment variables to create creates a combined data source name (DSN) that can be used to connect to the database.
+
+    implode <- function(..., sep='')
+        {
+        paste(..., collapse=sep)
+        }
+
+    pgdsn <- implode(
+        c(
+            "PG:dbname=",
+            dbname,        
+            " ",
+            "host=",
+            dbhost,        
+            " ",
+            "user=",
+            dbuser,        
+            " ",
+            "password=",
+            dbpass
+            )
+        )
+
 
 
 
