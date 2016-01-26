@@ -10,7 +10,7 @@ First step is to verify that you can connect to the server using your SSH keys.
 
 The first time you connect, your local client should prompt you for the pass phrase to access your private key.
 
-Exit the test connection and then re-connect to the server, adding a tunnel linking port 5432 on your local machine to port 5432 on the PostgreSQL database container.
+Exit the test connection and then re-connect to the server, adding a tunnel linking port 5432 on your local machine to port 5432 on the database container.
 
     [user@laptop]
     ssh -L 5432:postgis:5432  <USERNAME>@postgis-04.metagrid.xyz
