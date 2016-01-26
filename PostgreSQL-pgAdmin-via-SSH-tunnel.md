@@ -35,9 +35,9 @@ The client should prompt you for the database password. Enter the password and c
         \dt
         \q
 
-If you leave the tunnel connection open, you should be able to connect and disconnect multiple clients to the database. The only real difference is that you tell the clients to connect to the local end of the tunnel by specifying `localhost` as the database hostname.
+If you leave the tunnel connection open, you should be able to connect and disconnect multiple clients to the database. The only real difference is that you need to tell the clients to connect to the local end of the tunnel by specifying `localhost` as the database hostname.
 
-If you use this technique a lot, then you can make it simpler to use by adding an alias for the tunnel connection to your local client configuration.
+You can make the tunnel command simpler to use by adding an alias for the tunnel connection to your local client configuration.
 
     [user@laptop]
     gedit "${HOME:?}/.ssh/config" &
@@ -53,4 +53,5 @@ You should now be able to create the tunnel using the alias.
 
     [user@laptop]
     ssh astrotrop-postgis-tunnel
+
 
