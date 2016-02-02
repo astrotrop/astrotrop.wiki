@@ -1,6 +1,4 @@
-This page details the initial tests used to check that the RStudio container is configured correctly and can access the PostgreSQL database.
-
-The RStudio server has a configuration file readable from within RStudio listing the database name, host name, user name and password needed to connect to the PostgreSQL database.
+On the RStudio server, R has been given read access to a text file on the server listing the database name, host name, user name and password needed to connect to the PostgreSQL database.
 
     readRenviron("/data/environ")
 
@@ -12,7 +10,7 @@ The RStudio server should already have the [RPostgreSQL](https://packages.debian
 
     library(RPostgreSQL)
 
-You should be able to use the environment variables from the configuration file to create a connection to the database without having to hard code the database name, user name or password in your R script.
+Once this library has been loaded you should be able to use the environment variables from the configuration file to connect to the database without having to hard code the database name, user name or password in your R script.
 
     dbname <- Sys.getenv("POSTGRES_DATABASE")
     dbhost <- Sys.getenv("POSTGRES_HOSTNAME")
