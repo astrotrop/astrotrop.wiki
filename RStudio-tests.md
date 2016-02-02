@@ -1,4 +1,4 @@
-This page details the initial tests used to check that the RStudio container is configured correctly.
+This page details the initial tests used to check that the RStudio container is configured correctly and can access the PostgreSQL database.
 
 The RStudio server has a configuration file readable from within RStudio listing the database name, host name, user name and password needed to connect to the PostgreSQL database.
 
