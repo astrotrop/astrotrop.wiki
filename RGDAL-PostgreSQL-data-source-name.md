@@ -1,4 +1,4 @@
-When reading or writing data to or from a database _rgdal_ commands such as [writeOGR()](http://www.inside-r.org/packages/cran/rgdal/docs/writeOGR) expect a data source name (DSN) parameter containing all the database connection details in a single text string. 
+When reading or writing data to or from a database _rgdal_ commands such as [writeOGR()](http://www.inside-r.org/packages/cran/rgdal/docs/writeOGR) expect a data source name (DSN) parameter containing the database connection details in a single text string.
 
 The following R code concatenates the database name, hostname, user name and password to create a data source name (DSN).
 
