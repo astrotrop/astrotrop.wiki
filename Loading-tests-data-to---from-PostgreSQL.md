@@ -44,8 +44,7 @@ Test the PostgreSQL driver.
 Install the GDAL tools.
 
     #
-    # Debian has missing dependencies, so we need
-    # to build the R package from source.
+    # The Debian package has issues, so we need to install the R package here.
     install.packages("rgdal")
 
         #
