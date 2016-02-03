@@ -43,7 +43,7 @@ You can make the tunnel command simpler to use by adding an alias for the tunnel
     +       IdentityFile ~/.ssh/PRIVATE-KEY
     +       LocalForward 5432 postgis:5432
 
-You should now be able to create the tunnel using the alias rather than the long command.
+You should now be able to create the tunnelled connection using the alias rather than the long command.
 
     [user@laptop]
     ssh astrotrop-postgis-tunnel
