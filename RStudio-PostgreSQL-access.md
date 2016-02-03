@@ -1,4 +1,11 @@
-On the RStudio server, R has been given read access to a text file on the server listing the database name, host name, user name and password needed to connect to the PostgreSQL database.
+On the RStudio server, R has can read a text file on the server listing the database name, host name, user name and password needed to connect to the PostgreSQL database.
+
+    POSTGRES_DATABASE=########
+    POSTGRES_HOSTNAME=########
+    POSTGRES_USERNAME=########
+    POSTGRES_PASSWORD=########
+
+The values from the text file can be read from inside R by reading the text file as a set of environment variables.  
 
     readRenviron("/data/environ")
 
