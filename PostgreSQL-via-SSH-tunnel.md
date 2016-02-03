@@ -36,7 +36,7 @@ You can make the tunnel command simpler to use by adding an alias for the tunnel
     [user@laptop]
     gedit "${HOME:?}/.ssh/config" &
 
-    +   Host astrotrop-postgis-tunnel
+    +   Host astrotrop-postgis
     +       User USERNAME
     +       PasswordAuthentication no
     +       HostName postgis-04.metagrid.xyz
@@ -46,6 +46,6 @@ You can make the tunnel command simpler to use by adding an alias for the tunnel
 You should now be able to create the tunnelled connection using the alias rather than the long command.
 
     [user@laptop]
-    ssh astrotrop-postgis-tunnel
+    ssh astrotrop-postgis
 
 
