@@ -27,7 +27,7 @@ Once this library has been loaded you should be able to use the environment vari
     drv <- dbDriver("PostgreSQL")
     con <- dbConnect(drv, dbname=dbname, host=dbhost, user=dbuser, password=dbpass)
 
-You can use the database connection to verify that the correct PostGIS version has been installed.
+You can use the database connection to execute SQL queries as normal.
 
     data <- dbGetQuery(con, "SELECT postgis_full_version()")
     View(data)
