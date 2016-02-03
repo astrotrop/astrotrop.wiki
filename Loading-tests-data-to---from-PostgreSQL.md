@@ -12,6 +12,7 @@ Test the ODBC driver.
 
     #
     # Load the ODBC driver.
+    # https://packages.debian.org/sid/r-cran-rodbc
     library(RODBC)
 
     #
