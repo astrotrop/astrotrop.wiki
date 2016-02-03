@@ -82,7 +82,7 @@ Plot the test data.
     axis(2)
     grid()
 
-Write the test data into our database. Note the OGR functions use the `pgdsn` string to connect to the database.
+Write the test data into our database. Note the OGR functions use the PostgreSQL driver and `pgdsn` string to connect to the database.
 
     writeOGR(
         states,
