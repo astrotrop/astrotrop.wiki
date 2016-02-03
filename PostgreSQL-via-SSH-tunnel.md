@@ -3,7 +3,7 @@ This wiki page describes how to use a [SSH tunnel](https://en.wikipedia.org/wiki
 The first step is connect to the server, using the `-L` command line option to add a tunnel linking port 5432 on your local machine to port 5432 on the database server.
 
     [user@laptop]
-    ssh -L 5432:postgis:5432  <USERNAME>@postgis-04.metagrid.xyz
+    ssh -L 5432:postgis:5432  USERNAME@postgis-04.metagrid.xyz
 
 The first time you connect, your local client should prompt you for the pass phrase to access your private key.
 
@@ -43,7 +43,7 @@ You can make the tunnel command simpler to use by adding an alias for the tunnel
     +       IdentityFile ~/.ssh/PRIVATE-KEY
     +       LocalForward 5432 postgis:5432
 
-You should now be able to create the tunnel using the alias.
+You should now be able to create the tunnel using the alias rather than the long command.
 
     [user@laptop]
     ssh astrotrop-postgis-tunnel
