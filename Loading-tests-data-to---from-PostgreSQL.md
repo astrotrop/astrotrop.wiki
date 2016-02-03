@@ -61,7 +61,7 @@ Install the GDAL tools.
         # Geospatial Data Abstraction Library extensions to R successfully loaded]
         # ....
 
-Import a test shapefiles into R.
+Import a test shapefile into R.
  
     #
     # Import the test shapefiles.
