@@ -1,6 +1,6 @@
 This wiki page describes how to use a [SSH tunnel](https://en.wikipedia.org/wiki/Tunneling_protocol) to connect to the PostgreSQL database container.
 
-The first step is connect to the server, using the `-L` command line option to add a tunnel linking port 5432 on your local machine to port 5432 on the database container.
+The first step is connect to the server, using the `-L` command line option to add a tunnel linking port 5432 on your local machine to port 5432 on the database server.
 
     [user@laptop]
     ssh -L 5432:postgis:5432  <USERNAME>@postgis-04.metagrid.xyz
@@ -27,15 +27,11 @@ The client should prompt you for the database password. Enter the password and c
         \dt
         \q
 
-From the client's perspective it thinks it is connected to a database on the local machine, but underneath the SSH tunnel is catching any network traffic on local port 5432 and sending it port on the remote server via an encrypted connection.
-
-
+From the client's perspective it thinks it is connected to a database on the local machine, but underneath, the SSH tunnel is catching any network traffic on local port 5432 and sending it to the remote server via an encrypted connection.
 
 If you leave the tunnel connection open, you should be able to connect and disconnect multiple clients to the database. The only difference is that you need to tell the clients to connect to the local end of the tunnel by specifying `localhost` as the database hostname.
 
-
-
-You can make the tunnel command simpler to use by adding an alias for the tunnel connection to your local client configuration.
+You can make the tunnel command simpler to use by adding an alias for the tunnel connection to your local SSH configuration.
 
     [user@laptop]
     gedit "${HOME:?}/.ssh/config" &
